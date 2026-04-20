@@ -1,0 +1,12 @@
+style.css
+
+function showSection(id) {
+   // Seleccionamos todas las secciones
+   const sections = document.querySelectorAll('.content-section');
+   // Las ocultamos
+   sections.forEach(sec => sec.classList.remove('active'));
+   // Mostramos la que pediste
+   document.getElementById(id).classList.add('active');
+   // Volvemos arriba de la página
+   window.scrollTo({ top: 0, behavior: 'smooth' });
+}
